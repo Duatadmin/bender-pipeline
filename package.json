@@ -1,0 +1,38 @@
+{
+  "name": "bender-pipeline",
+  "version": "2.0.0",
+  "description": "Parallel story development pipelines with Dev+Review agent pairs for Claude Code. Git worktree isolation, cross-LLM code review, persistent state, and pluggable adapters.",
+  "keywords": [
+    "claude-code",
+    "agent-skills",
+    "skills",
+    "automation",
+    "code-review",
+    "pipeline",
+    "parallel-development",
+    "ai-agents",
+    "team-agents"
+  ],
+  "homepage": "https://github.com/Duatadmin/bender-pipeline#readme",
+  "bugs": {
+    "url": "https://github.com/Duatadmin/bender-pipeline/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Duatadmin/bender-pipeline.git"
+  },
+  "license": "MIT",
+  "author": "Duatadmin",
+  "files": [
+    "SKILL.md",
+    "CHANGELOG.md",
+    "README.md",
+    "references/",
+    "adapters/",
+    "hooks/",
+    "scripts/"
+  ],
+  "scripts": {
+    "postinstall": "node scripts/postinstall.js"
+  }
+}
